@@ -1,0 +1,6 @@
+{
+  "name": "VoltShare",
+  "description": "Community-powered electric two-wheeler EV charger sharing platform for riders and residential hosts across India.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

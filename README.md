@@ -118,3 +118,34 @@ Bengaluru, Karnataka, India.
 The initial demonstration version uses sample charging locations around Bengaluru. These are demonstration listings, not verified operational charging stations.
 
 ## 🌟 Future Enhancements
+
+- Real-time charger availability.
+- Secure online payment integration.
+- Live navigation and distance estimation.
+- Verified charger owner profiles.
+- Mobile application.
+- Advanced booking notifications.
+- Expansion to additional Indian cities.
+
+## 👨‍💻 Project Information
+
+**Project Name:** VoltShare – EV Charger Sharing Platform
+
+**Project Domain:** Community Development / Web Application Development
+
+**Target Users:** Electric scooter and electric motorcycle riders in India.
+
+**Project Type:** Software-based community project.
+
+## 🤝 Contributions
+
+Contributions, suggestions and improvements are welcome.
+
+## 📜 Disclaimer
+
+VoltShare is an academic community project prototype. Demonstration data, sample locations and simulated transactions are not representations of verified live charging infrastructure or actual financial transactions.
+
+---
+
+### ⚡ VoltShare
+**Powering Every Journey, Together.**

@@ -1,151 +1,72 @@
-# ⚡ VoltShare – EV Charger Sharing Platform
+# ⚡ ChargeMitra – Smart Community-Based EV Charger Sharing Platform
 
-### Powering Every Journey, Together.
+**Your Neighbourhood. Your Charger. Your Power.**
 
-VoltShare is a community-powered EV charger-sharing platform designed exclusively for electric two-wheelers in India. It connects electric scooter and electric motorcycle riders with individuals who are willing to share their privately owned charging facilities.
+ChargeMitra is a community-driven EV charger-sharing platform designed to connect Electric Vehicle (EV) owners with nearby individuals who have privately owned charging facilities available for sharing.
 
-Our goal is to make EV charging more accessible, convenient and community-driven.
+The platform promotes accessible, convenient, and affordable EV charging by allowing charger owners to list their charging facilities and EV users to discover, request, and book compatible chargers within their neighbourhood.
 
----
+## 🌟 Key Features
 
-## 🚀 Project Overview
+- 🔐 **User Authentication** – Secure registration and login for users.
+- 🔌 **Charger Registration** – Charger owners can list their charging facilities.
+- 📍 **Location-Based Discovery** – Find nearby available EV chargers.
+- 🚗 **Vehicle Compatibility** – Discover chargers suitable for different EVs.
+- 📅 **Booking Management** – Send, approve, and manage charging requests.
+- 💰 **Flexible Pricing** – Charger owners can specify charging fees.
+- 👤 **User Profiles** – Manage personal and charger-related information.
+- 📊 **Dashboard** – View bookings, listed chargers, and activity.
+- ⭐ **Community Trust** – Support transparent interactions between charger owners and EV users.
 
-Finding an accessible charging point can be challenging for electric two-wheeler riders, particularly when they are travelling or running low on battery.
+## 🎯 Project Objectives
 
-VoltShare addresses this challenge by creating a platform where:
-
-- Charger owners can register and share their charging facilities.
-- EV riders can discover nearby charging points.
-- Riders can check charger availability and compatibility.
-- Users can request charging slots.
-- Charger owners can approve or reject booking requests.
-
-## 🎯 Objectives
-
-- Promote community-based EV charging.
-- Improve accessibility to charging facilities.
+- Make EV charging more accessible within residential communities.
 - Encourage sharing of privately owned charging infrastructure.
-- Support electric two-wheeler adoption.
-- Build a convenient and user-friendly charging ecosystem.
-
-## ✨ Key Features
-
-### 👤 User Management
-- Rider and charger owner registration.
-- Secure authentication.
-- Role-based dashboards.
-- Profile management.
-
-### 🗺️ Charger Discovery
-- Interactive Bengaluru charger map.
-- Nearby charging point discovery.
-- Location-based search.
-- Charger availability information.
-- Compatibility and price filters.
-
-### 🔌 Charger Management
-- Register private charging facilities.
-- Add charger specifications.
-- Set pricing and availability.
-- Update charger details.
-- Manage incoming booking requests.
-
-### 📅 Booking Management
-- Search compatible chargers.
-- Select available time slots.
-- Request charging bookings.
-- Owner approval and rejection.
-- Booking status tracking.
-- Booking history.
-
-### 📊 Admin Dashboard
-- User management.
-- Charger listing management.
-- Booking monitoring.
-- Platform statistics.
-- Community activity overview.
-
-### 🌱 Community Impact
-- Shared charging facility statistics.
-- Rider participation.
-- Booking activity.
-- Estimated environmental impact.
-
-## 🛵 Supported Vehicles
-
-VoltShare Version 1.0 focuses exclusively on electric two-wheelers.
-
-Examples:
-- Ather Electric Scooters
-- TVS iQube
-- Bajaj Chetak
-- Ola Electric S1 Series
-- Hero Vida
-- Simple Energy
-- Ultraviolette
-
-Vehicle and charger compatibility must be checked before booking.
+- Reduce dependency on dedicated public charging stations.
+- Promote sustainable transportation and resource utilization.
+- Build a connected EV charging ecosystem.
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| React | Frontend development |
-| TypeScript | Type safety |
-| Tailwind CSS | Styling |
-| Firebase | Authentication and database |
-| Leaflet | Interactive maps |
-| OpenStreetMap | Map data |
-| Recharts | Data visualisation |
-| Lucide React | Icons |
+Update this section according to the technologies actually used in the project.
 
-*The final stack may vary depending on the implemented version.*
+- **Frontend:** [Your frontend technology]
+- **Backend:** [Your backend technology]
+- **Database:** [Your database]
+- **Maps & Location:** [Your maps integration]
+- **Development Tools:** Git, GitHub
 
-## 🏗️ Application Workflow
+## 🔄 How It Works
 
-1. User registers as an EV rider or charger owner.
-2. Charger owner lists a private charging facility.
-3. Rider searches for nearby charging facilities.
-4. Rider checks compatibility and availability.
-5. Rider submits a booking request.
-6. Charger owner approves or rejects the request.
-7. Rider tracks the booking status.
+1. Register or log in to ChargeMitra.
+2. Charger owners add their charging facilities and availability.
+3. EV users search for nearby compatible chargers.
+4. Users send booking requests.
+5. Charger owners approve or reject requests.
+6. Users access the approved charging facility according to the booking.
 
-## 📍 Initial Project Location
+## 🌍 Community Impact
 
-Bengaluru, Karnataka, India.
+ChargeMitra aims to encourage collaborative resource sharing, strengthen neighbourhood connections, improve EV charging accessibility, and contribute towards a cleaner and more sustainable future.
 
-The initial demonstration version uses sample charging locations around Bengaluru. These are demonstration listings, not verified operational charging stations.
+## 🚀 Future Enhancements
 
-## 🌟 Future Enhancements
-
+- Integrated online payments.
 - Real-time charger availability.
-- Secure online payment integration.
-- Live navigation and distance estimation.
-- Verified charger owner profiles.
-- Mobile application.
-- Advanced booking notifications.
-- Expansion to additional Indian cities.
+- Advanced map-based charger discovery.
+- User ratings and reviews.
+- QR-based charger verification.
+- Smart charging analytics.
+- Mobile application support.
 
-## 👨‍💻 Project Information
+## 👨‍💻 Project Status
 
-**Project Name:** VoltShare – EV Charger Sharing Platform
+Developed as a community-focused engineering project to explore smart mobility, sustainable transportation, and technology-enabled resource sharing.
 
-**Project Domain:** Community Development / Web Application Development
+## 📄 License
 
-**Target Users:** Electric scooter and electric motorcycle riders in India.
-
-**Project Type:** Software-based community project.
-
-## 🤝 Contributions
-
-Contributions, suggestions and improvements are welcome.
-
-## 📜 Disclaimer
-
-VoltShare is an academic community project prototype. Demonstration data, sample locations and simulated transactions are not representations of verified live charging infrastructure or actual financial transactions.
+This project is developed for educational and community innovation purposes.
 
 ---
 
-### ⚡ VoltShare
-**Powering Every Journey, Together.**
+**ChargeMitra – Powering Communities, One Charge at a Time.** ⚡

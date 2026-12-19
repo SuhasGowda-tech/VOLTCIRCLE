@@ -1,72 +1,74 @@
-# ⚡ ChargeMitra – Smart Community-Based EV Charger Sharing Platform
+# ⚡ VoltCircle – Smart Community-Based EV Charger Sharing Platform
 
-**Your Neighbourhood. Your Charger. Your Power.**
+**Connecting EV Owners. Sharing Power. Building Greener Communities.**
 
-ChargeMitra is a community-driven EV charger-sharing platform designed to connect Electric Vehicle (EV) owners with nearby individuals who have privately owned charging facilities available for sharing.
+VoltCircle is a community-driven EV charger-sharing platform designed to connect Electric Vehicle (EV) owners with nearby individuals who have privately owned charging facilities available for sharing.
 
-The platform promotes accessible, convenient, and affordable EV charging by allowing charger owners to list their charging facilities and EV users to discover, request, and book compatible chargers within their neighbourhood.
+The platform enables charger owners to list their charging facilities while allowing EV users to discover nearby compatible chargers, check availability, and request bookings.
 
 ## 🌟 Key Features
 
-- 🔐 **User Authentication** – Secure registration and login for users.
-- 🔌 **Charger Registration** – Charger owners can list their charging facilities.
-- 📍 **Location-Based Discovery** – Find nearby available EV chargers.
-- 🚗 **Vehicle Compatibility** – Discover chargers suitable for different EVs.
-- 📅 **Booking Management** – Send, approve, and manage charging requests.
-- 💰 **Flexible Pricing** – Charger owners can specify charging fees.
-- 👤 **User Profiles** – Manage personal and charger-related information.
-- 📊 **Dashboard** – View bookings, listed chargers, and activity.
-- ⭐ **Community Trust** – Support transparent interactions between charger owners and EV users.
+- 🔐 User Registration and Authentication
+- 🔌 EV Charger Listing and Management
+- 📍 Location-Based Charger Discovery
+- 🚗 Vehicle and Charger Compatibility
+- 📅 Online Booking and Request Management
+- ✅ Booking Approval and Rejection
+- 💰 Flexible Charging Prices
+- 👤 User Profile Management
+- 📊 Interactive User Dashboard
+- ⭐ Community-Based Resource Sharing
 
 ## 🎯 Project Objectives
 
-- Make EV charging more accessible within residential communities.
-- Encourage sharing of privately owned charging infrastructure.
-- Reduce dependency on dedicated public charging stations.
-- Promote sustainable transportation and resource utilization.
-- Build a connected EV charging ecosystem.
+- Improve accessibility to EV charging facilities.
+- Encourage sharing of privately owned chargers.
+- Support EV users in finding nearby charging options.
+- Promote sustainable and eco-friendly transportation.
+- Build a connected community-based charging ecosystem.
+
+## 🔄 How VoltCircle Works
+
+1. Users register or log in to the platform.
+2. Charger owners list their charging facilities.
+3. EV users discover nearby available chargers.
+4. Users check compatibility and charging details.
+5. Users submit booking requests.
+6. Charger owners approve or reject requests.
+7. Users access the charger according to the approved booking.
 
 ## 🛠️ Technology Stack
 
-Update this section according to the technologies actually used in the project.
+Update these according to the actual implementation:
 
-- **Frontend:** [Your frontend technology]
-- **Backend:** [Your backend technology]
-- **Database:** [Your database]
-- **Maps & Location:** [Your maps integration]
-- **Development Tools:** Git, GitHub
-
-## 🔄 How It Works
-
-1. Register or log in to ChargeMitra.
-2. Charger owners add their charging facilities and availability.
-3. EV users search for nearby compatible chargers.
-4. Users send booking requests.
-5. Charger owners approve or reject requests.
-6. Users access the approved charging facility according to the booking.
-
-## 🌍 Community Impact
-
-ChargeMitra aims to encourage collaborative resource sharing, strengthen neighbourhood connections, improve EV charging accessibility, and contribute towards a cleaner and more sustainable future.
+- Frontend: [Technology]
+- Backend: [Technology]
+- Database: [Technology]
+- Maps Integration: [Technology]
+- Development Tools: Git and GitHub
 
 ## 🚀 Future Enhancements
 
-- Integrated online payments.
-- Real-time charger availability.
-- Advanced map-based charger discovery.
+- Integrated online payment gateway.
+- Real-time charger availability tracking.
+- Advanced map-based navigation.
 - User ratings and reviews.
 - QR-based charger verification.
-- Smart charging analytics.
-- Mobile application support.
+- Charging history and analytics.
+- Mobile application integration.
 
-## 👨‍💻 Project Status
+## 🌍 Community Impact
 
-Developed as a community-focused engineering project to explore smart mobility, sustainable transportation, and technology-enabled resource sharing.
+VoltCircle aims to make EV charging more accessible by encouraging individuals and communities to share existing charging infrastructure. It promotes collaborative resource utilization and contributes towards a cleaner and more sustainable transportation ecosystem.
+
+## 📌 Project Status
+
+Developed as an engineering community project focused on smart mobility, sustainable transportation, and technology-enabled resource sharing.
 
 ## 📄 License
 
-This project is developed for educational and community innovation purposes.
+This project is intended for educational and community innovation purposes.
 
 ---
 
-**ChargeMitra – Powering Communities, One Charge at a Time.** ⚡
+**VoltCircle – Powering Connections, Charging the Future.** ⚡
